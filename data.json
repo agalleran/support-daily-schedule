@@ -1,7 +1,7 @@
 {
   "_comment": "Support Team Schedule data. Edit this file to update the live page. OOO dates use YYYY-MM-DD format; 'end' is exclusive (the first day they're back). Days array uses 0=Sun through 6=Sat; values are [startMinsPT, endMinsPT] or null if not working.",
   "meta": {
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-15",
     "cal_start": "2026-05-15",
     "cal_end": "2026-12-31"
   },
@@ -1336,6 +1336,10 @@
       {
         "start": "2026-12-22",
         "end": "2026-12-23"
+      },
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-19"
       }
     ],
     "tiamarie.dennington@front.com": [
@@ -1792,6 +1796,11 @@
         "start": "2026-12-14",
         "end": "2026-12-15",
         "label": "Sick"
+      },
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-16",
+        "label": "Sick"
       }
     ],
     "eddie.maguire@front.com": [
@@ -1879,6 +1888,11 @@
       {
         "start": "2026-12-07",
         "end": "2026-12-08"
+      },
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-16",
+        "label": "Sick"
       }
     ]
   },
