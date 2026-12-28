@@ -224,6 +224,12 @@ async function main() {
   const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 
   const { ds, dow, dayName, monthName, dayNum, month, year } = getTodayPT();
+
+  // Pause: skip posting Dec 28 – Jan 3 (team off for the holidays)
+  if (ds >= '2026-12-28' && ds <= '2027-01-03') {
+    console.log(`Skipping Slack post for ${ds} — holiday pause (Dec 28 – Jan 3).`);
+    return;
+  }
   const inRange = data.meta.cal_start <= ds && ds <= data.meta.cal_end;
 
   // Build schedule content
